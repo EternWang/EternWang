@@ -1,48 +1,27 @@
 # Hongyu Wang
 
-I build reproducible research workflows at the boundary of AI evaluation,
-institutional text analysis, and quantitative data work. My current main project is
-**LegalBenchPro**, a benchmark-in-progress for evaluating large language models on
-public legal exams and de-identified Chinese civil-case reasoning tasks.
+[Personal website](https://eternwang.github.io/) · [Publications](https://eternwang.github.io/#papers) · [CV](https://eternwang.github.io/assets/Hongyu-Wang-CV.pdf)
 
-## Current Focus
+I study how models reason from evidence and how people verify AI-generated claims before acting on them. I work with [Arman Cohan](https://armancohan.com/) and [Yilun Zhao](https://yilunzhao.github.io/) at the Yale NLP Lab and with [Hua Shen](https://hua-shen.org/) at NYU Shanghai’s BiAlign Lab. I earned my B.A. in Physics from UC Santa Barbara.
 
-- AI-assisted research engineering for data cleaning, documentation, and audit trails.
-- Legal and institutional text datasets, especially Chinese-language materials.
-- Python workflows for reproducible analysis, uncertainty accounting, and generated
-  figures/tables.
-- Evaluation design: how benchmark performance transfers, fails, or changes across
-  more realistic reasoning settings.
-- AI-assisted research practice: using language models for coding, data cleaning, and
-  research support while preserving provenance, validation, and version control.
+## Research
 
-## Selected Research Portfolio
+| Project | Overview |
+| :--- | :--- |
+| **[LegalScope](https://eternwang.github.io/LegalScope/)**<br>[Paper](https://arxiv.org/abs/2611.35671) · [Code](https://github.com/EternWang/LegalScope) · [Hugging Face](https://huggingface.co/datasets/Hongyu801/LegalScope) · [Results](https://eternwang.github.io/LegalScope/results.html) | Exam-to-case transfer in legal reasoning across 861 exam questions, 276 lawyer-reviewed case prompts and 28 model configurations.<br><em>EACL 2027 Main Conference · AIMS Workshop at COLM 2026</em> |
+| **[EgoPass-Bench](https://eternwang.github.io/egopass.html)**<br>[Paper](https://arxiv.org/abs/2611.24995) | First-person video understanding across 2,201 questions and 284 clips. Can a model tell which objects may obstruct the camera wearer’s path? |
+| **[LabBridge](https://eternwang.github.io/labbridge.html)**<br>[Paper](https://drive.google.com/file/d/1qcBEYL0zBvkQud-bcmaIVtlsXQpZsXIi/view) | How students check assumptions about joining a research lab. A randomized study paired 42 students across four labs. |
+| **[Enough for What?](https://eternwang.github.io/enough-for-what.html)**<br>[Paper](https://drive.google.com/file/d/1d85LqymYsPE61K7IGheutxOIAYKpoioH/view) | How intended use shapes verification of AI outputs. A think-aloud study with 40 researchers and a preregistered experiment with 97 participants. |
+| **[Who Can Verify?](https://eternwang.github.io/who-can-verify.html)**<br>[Paper](https://drive.google.com/file/d/1SSZTDZkNaiKq_maKJsVBa4NsbsGzClhy/view) | How research teams divide responsibility for checking evidence. A review of 1,600 sources and interviews with 19 researchers and staff. |
+| **[Common-reward bandits](https://eternwang.github.io/bandits.html)**<br>[Paper](https://arxiv.org/abs/2610.29673) | When independent learners sharing a reward converge to a suboptimal outcome, and when they can reach the global optimum. |
 
-| Project | What It Shows |
-| --- | --- |
-| [LegalBenchPro](https://github.com/EternWang/LegalBenchPro) | LLM legal-reasoning benchmark with Chinese civil cases, public-exam tasks, scoring protocols, data card, and reproducible sample extraction. |
-| [pnmr-relaxation-analysis](https://github.com/EternWang/pnmr-relaxation-analysis) | Signal processing pipeline with echo detection, nonlinear fitting, uncertainty estimates, tests, and generated figures. |
-| [cavendish-torsion-balance](https://github.com/EternWang/cavendish-torsion-balance) | Computer-vision and time-series workflow from raw tracking data to calibrated measurements and systematics tables. |
-| [co-60-attenuation-analysis](https://github.com/EternWang/co-60-attenuation-analysis) | Regression and control-test analysis with documented modeling choices and reproducible plots. |
-| [fourier-optics-lab](https://github.com/EternWang/fourier-optics-lab) | Constrained regression, method comparison, structured outputs, and analytic uncertainty propagation. |
-| [hd-isotope-shift](https://github.com/EternWang/hd-isotope-shift) | Repeated-measurement spectroscopy with calibration-aware uncertainty propagation and explicit raw-fit windows. |
+My [current research](https://eternwang.github.io/#experience) explores how people predict the effects of changes to AI instructions and how game creators check whether AI-assisted edits preserve their design goals.
 
-## Additional Public Work
+<details>
+<summary>Earlier work in physics</summary>
 
-I also keep a few smaller course and lab repositories public when they show a clear
-research workflow:
+- [Pulsed NMR](https://github.com/EternWang/pnmr-relaxation-analysis) · [Hydrogen–deuterium isotope shift](https://github.com/EternWang/hd-isotope-shift) · [Fourier optics](https://github.com/EternWang/fourier-optics-lab)
+- [Cavendish torsion balance](https://github.com/EternWang/cavendish-torsion-balance) · [Dust dynamics in a binary system](https://github.com/EternWang/dust-clearance-rotating-binary)
+- [Cobalt-60 attenuation](https://github.com/EternWang/co-60-attenuation-analysis) · [Radiation survey](https://github.com/EternWang/parking-structure-radiation-analysis)
 
-- [dust-clearance-rotating-binary](https://github.com/EternWang/dust-clearance-rotating-binary):
-  RK4 simulation of dust clearing in a rotating binary, with generated diagnostics and
-  a reproducible simulation pipeline.
-- [parking-structure-radiation-analysis](https://github.com/EternWang/parking-structure-radiation-analysis):
-  radiation survey and gamma-spectrum analysis with uncertainty propagation, XML parsing,
-  tests, and report-facing figures.
-
-## Research Practices
-
-Across projects, I try to turn messy research inputs into documented, rerunnable
-artifacts: scripts, metadata, data cards, tests, model assumptions, and honest release
-constraints. My GitHub is organized around a simple habit: make the path from raw
-inputs to reported outputs visible enough that another reader can inspect, rerun, and
-question it.
+</details>
