@@ -4,24 +4,3 @@
 
 I study how models reason from evidence and how people verify AI-generated claims before acting on them. I work with [Arman Cohan](https://armancohan.com/) and [Yilun Zhao](https://yilunzhao.github.io/) at the Yale NLP Lab and with [Hua Shen](https://hua-shen.org/) at NYU Shanghai’s BiAlign Lab. I earned my B.A. in Physics from UC Santa Barbara.
 
-## Research
-
-| Project | Overview |
-| :--- | :--- |
-| **[LegalScope](https://eternwang.github.io/LegalScope/)**<br>[Paper](https://arxiv.org/abs/2611.35671) · [Code](https://github.com/EternWang/LegalScope)<br>[Data](https://huggingface.co/datasets/Hongyu801/LegalScope) · [Results](https://eternwang.github.io/LegalScope/results.html) | Legal reasoning across 861 exam questions, 276 lawyer-reviewed case prompts and 28 model configurations.<br><em>EACL 2027 Main Conference · AIMS Workshop at COLM 2026</em> |
-| **[EgoPass-Bench](https://eternwang.github.io/egopass.html)**<br>[Paper](https://arxiv.org/abs/2611.24995) | Can models spot objects that may obstruct the wearer’s path? 2,201 questions across 284 first-person video clips. |
-| **[LabBridge](https://eternwang.github.io/labbridge.html)**<br>[Paper](https://drive.google.com/file/d/1qcBEYL0zBvkQud-bcmaIVtlsXQpZsXIi/view) | How students clarify what a lab expects of new members. A randomized study with 42 students across four labs. |
-| **[Enough for What?](https://eternwang.github.io/enough-for-what.html)**<br>[Paper](https://drive.google.com/file/d/1d85LqymYsPE61K7IGheutxOIAYKpoioH/view) | How intended use shapes verification of AI outputs. A think-aloud study (n = 40) and a preregistered experiment (n = 97). |
-| **[Who Can Verify?](https://eternwang.github.io/who-can-verify.html)**<br>[Paper](https://drive.google.com/file/d/1SSZTDZkNaiKq_maKJsVBa4NsbsGzClhy/view) | How research teams divide responsibility for checking evidence. A review of 1,600 sources and interviews with 19 researchers and staff. |
-| **[Common-reward bandits](https://eternwang.github.io/bandits.html)**<br>[Paper](https://arxiv.org/abs/2610.29673) | When can independent learners maximize a shared reward, and when do they get stuck in a coordination trap? |
-
-My [current research](https://eternwang.github.io/#experience) explores how people predict the effects of changes to AI instructions and how game creators check whether AI-assisted edits preserve their design goals.
-
-<details>
-<summary>Earlier work in physics</summary>
-
-- [Pulsed NMR](https://github.com/EternWang/pnmr-relaxation-analysis) · [Hydrogen–deuterium isotope shift](https://github.com/EternWang/hd-isotope-shift) · [Fourier optics](https://github.com/EternWang/fourier-optics-lab)
-- [Cavendish torsion balance](https://github.com/EternWang/cavendish-torsion-balance) · [Dust dynamics in a binary system](https://github.com/EternWang/dust-clearance-rotating-binary)
-- [Cobalt-60 attenuation](https://github.com/EternWang/co-60-attenuation-analysis) · [Radiation survey](https://github.com/EternWang/parking-structure-radiation-analysis)
-
-</details>
